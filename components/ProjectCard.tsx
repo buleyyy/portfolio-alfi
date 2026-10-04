@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { Project } from "@/lib/content";
+import { type Project } from "@/lib/content";
 import ProjectVisual from "@/components/ProjectVisual";
 import AliNurseryGallery from "@/components/AliNurseryGallery";
 import { FiUsers, FiClipboard, FiBarChart2, FiPlus, FiExternalLink } from "react-icons/fi";
@@ -36,11 +36,11 @@ function StackChips({ stack }: { stack: string[] }) {
       {stack.map((t) => (
         <span
           key={t}
-          className="text-xs px-3 py-1.5 rounded-md"
+          className="font-mono text-[11px] px-2.5 py-1 rounded-[4px]"
           style={{
-            background: "var(--bg-elevated-2)",
+            background: "rgba(79,141,253,0.06)",
             color: "var(--text-secondary)",
-            border: "1px solid var(--border-subtle)",
+            border: "1px solid var(--border-medium)",
           }}
         >
           {t}
@@ -67,37 +67,45 @@ export default function ProjectCard({
       }`}
     >
       {/* ===== Top: visual + copy, side by side ===== */}
-      <div className="grid md:grid-cols-2 gap-0 md:gap-12 items-center">
-        <div
-          className={`aspect-[16/10] md:aspect-auto md:h-full ${
-            reverse ? "md:order-2" : ""
-          }`}
-        >
-          <ProjectVisual kind={project.kind} image={project.image} name={project.name} />
+      <div className="grid md:grid-cols-2 gap-0 md:gap-6 items-center">
+        <div className={`relative p-4 md:p-6 md:self-stretch ${reverse ? "md:order-2" : ""}`}>
+          <div
+            aria-hidden="true"
+            className="absolute inset-8 rounded-full blur-3xl opacity-60 pointer-events-none"
+            style={{
+              background:
+                "radial-gradient(closest-side, rgba(79,141,253,0.28), rgba(91,77,255,0.12) 60%, transparent)",
+            }}
+          />
+          <div className="img-frame hud-ticks relative aspect-[16/10] md:aspect-auto md:h-full md:min-h-[300px] rounded-[var(--radius-md)] overflow-hidden">
+            <ProjectVisual kind={project.kind} image={project.image} imagePosition={project.imagePosition} name={project.name} />
+          </div>
         </div>
 
-        <div className="p-7 md:p-10 space-y-5">
-          <div className="flex items-baseline gap-3">
+        <div className="p-7 md:p-10 md:pl-6 space-y-5">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
             <span
-              className="text-xs font-mono tracking-widest"
-              style={{ color: "var(--accent-violet)" }}
-            >
-              {project.index}
-            </span>
-            <span
-              className="text-[10px] uppercase tracking-[0.2em] px-2.5 py-1 rounded-full"
-              style={{
-                border: "1px solid var(--border-medium)",
-                color: "var(--text-tertiary)",
-              }}
+              className="meta px-2.5 py-1 rounded-[4px]"
+              style={{ border: "1px solid var(--border-medium)" }}
             >
               {kindLabel[project.kind]}
             </span>
+            {project.status && (
+              <span className="meta inline-flex items-center gap-2">
+                <span
+                  className="w-1.5 h-1.5 rounded-full flow-node"
+                  style={{ background: "var(--accent-cyan)" }}
+                />
+                {project.status}
+              </span>
+            )}
           </div>
 
           <div>
-            <h3 className="text-2xl md:text-3xl font-bold tracking-tight">{project.name}</h3>
-            <p className="text-sm mt-1" style={{ color: "var(--accent-blue)" }}>
+            <h3 className="text-3xl md:text-4xl font-bold tracking-tight leading-[1.05]">
+              {project.name}
+            </h3>
+            <p className="text-sm mt-2" style={{ color: "var(--accent-blue)" }}>
               {project.tagline}
             </p>
           </div>
@@ -110,8 +118,12 @@ export default function ProjectCard({
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
-            className="cursor-pointer text-xs font-semibold uppercase tracking-wider flex items-center gap-2"
-            style={{ color: "var(--text-primary)" }}
+            className="btn-outline meta cursor-pointer inline-flex items-center gap-2.5 px-3.5 py-2 rounded-[var(--radius-sm)]"
+            style={{
+              color: "var(--text-primary)",
+              border: "1px solid var(--border-medium)",
+              background: "rgba(79,141,253,0.05)",
+            }}
           >
             <span
               className="w-4 h-4 rounded-full flex items-center justify-center transition-transform duration-[var(--dur-fast)]"
@@ -153,8 +165,9 @@ export default function ProjectCard({
                   <div
                     className="w-9 h-9 rounded-[var(--radius-sm)] flex items-center justify-center mb-4"
                     style={{
-                      background: "rgba(139,124,246,0.12)",
-                      color: "var(--accent-violet)",
+                      background: "rgba(79,141,253,0.08)",
+                      border: "1px solid rgba(120,150,255,0.3)",
+                      color: "var(--accent-cyan)",
                     }}
                   >
                     <f.icon size={16} />
@@ -181,7 +194,7 @@ export default function ProjectCard({
                     border: "1px solid var(--border-subtle)",
                   }}
                 >
-                  <p className="text-[11px] uppercase tracking-widest font-semibold mb-2" style={{ color: "var(--text-tertiary)" }}>
+                  <p className="meta mb-2" style={{ color: "var(--accent-cyan)" }}>
                     {f.title}
                   </p>
                   <p className="text-xs leading-relaxed" style={{ color: "var(--text-secondary)" }}>
@@ -196,7 +209,7 @@ export default function ProjectCard({
                   border: "1px solid var(--border-subtle)",
                 }}
               >
-                <p className="text-[11px] uppercase tracking-widest font-semibold mb-2" style={{ color: "var(--text-tertiary)" }}>
+                <p className="meta mb-2" style={{ color: "var(--accent-cyan)" }}>
                   System
                 </p>
                 <ul className="space-y-1">
@@ -214,7 +227,7 @@ export default function ProjectCard({
           {isAliNursery && (
             <div className="space-y-4">
               <div>
-                <p className="text-[11px] uppercase tracking-widest font-semibold mb-1.5" style={{ color: "var(--text-tertiary)" }}>
+                <p className="meta mb-1.5" style={{ color: "var(--accent-cyan)" }}>
                   Solution
                 </p>
                 <p className="text-sm leading-relaxed" style={{ color: "var(--text-secondary)" }}>
@@ -222,13 +235,13 @@ export default function ProjectCard({
                 </p>
               </div>
               <div>
-                <p className="text-[11px] uppercase tracking-widest font-semibold mb-1.5" style={{ color: "var(--text-tertiary)" }}>
+                <p className="meta mb-1.5" style={{ color: "var(--accent-cyan)" }}>
                   Role
                 </p>
                 <p className="text-sm" style={{ color: "var(--text-secondary)" }}>{project.role}</p>
               </div>
               <div>
-                <p className="text-[11px] uppercase tracking-widest font-semibold mb-1.5" style={{ color: "var(--text-tertiary)" }}>
+                <p className="meta mb-1.5" style={{ color: "var(--accent-cyan)" }}>
                   Outcome
                 </p>
                 <p className="text-sm leading-relaxed" style={{ color: "var(--text-secondary)" }}>
@@ -240,7 +253,7 @@ export default function ProjectCard({
 
           {/* Tech stack */}
           <div>
-            <p className="text-[11px] uppercase tracking-widest font-semibold mb-3" style={{ color: "var(--text-tertiary)" }}>
+            <p className="meta mb-3" style={{ color: "var(--accent-cyan)" }}>
               Tech Stack
             </p>
             <StackChips stack={project.stack} />
@@ -253,19 +266,11 @@ export default function ProjectCard({
                 href={project.reportsLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded-[var(--radius-sm)] transition-all duration-[var(--dur-fast)] hover:-translate-y-0.5"
+                className="btn-outline meta inline-flex items-center gap-2 px-4 py-2.5 rounded-[var(--radius-sm)]"
                 style={{
                   background: "var(--bg-elevated-2)",
                   border: "1px solid var(--border-medium)",
                   color: "var(--text-primary)",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = "rgba(139,124,246,0.4)";
-                  e.currentTarget.style.boxShadow = "0 8px 24px rgba(99,102,241,0.15)";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = "var(--border-medium)";
-                  e.currentTarget.style.boxShadow = "none";
                 }}
               >
                 <FiExternalLink size={14} />
@@ -280,9 +285,9 @@ export default function ProjectCard({
               <div className="flex items-center gap-2 mb-4">
                 <span
                   className="w-1.5 h-1.5 rounded-full"
-                  style={{ background: "var(--accent-violet)" }}
+                  style={{ background: "var(--accent-cyan)" }}
                 />
-                <p className="text-[11px] uppercase tracking-widest font-bold" style={{ color: "var(--text-primary)" }}>
+                <p className="meta" style={{ color: "var(--text-primary)" }}>
                   Project Preview
                 </p>
               </div>

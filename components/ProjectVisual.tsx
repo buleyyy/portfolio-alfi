@@ -1,4 +1,8 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
+import Lightbox from "@/components/ui/Lightbox";
 import type { ProjectKind } from "@/lib/content";
 
 // Abstract, kind-specific visual treatment so projects don't all
@@ -10,21 +14,39 @@ import type { ProjectKind } from "@/lib/content";
 interface ProjectVisualProps {
   kind: ProjectKind;
   image?: string;
+  imagePosition?: string;
   name: string;
 }
 
-export default function ProjectVisual({ kind, image, name }: ProjectVisualProps) {
+export default function ProjectVisual({ kind, image, imagePosition, name }: ProjectVisualProps) {
+  const [open, setOpen] = useState(false);
+
   if (image) {
     return (
-      <div className="relative w-full h-full">
+      <div className="group relative w-full h-full">
         <Image
           src={image}
           alt={name}
           fill
           sizes="(min-width: 1024px) 640px, 100vw"
           quality={100}
-          className="object-cover"
+          className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
+          style={imagePosition ? { objectPosition: imagePosition } : undefined}
         />
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
+          aria-label={`Expand photo: ${name}`}
+          className="absolute inset-0 w-full h-full cursor-zoom-in"
+        />
+        {open && (
+          <Lightbox
+            images={[{ src: image, alt: name }]}
+            index={0}
+            onIndexChange={() => {}}
+            onClose={() => setOpen(false)}
+          />
+        )}
       </div>
     );
   }

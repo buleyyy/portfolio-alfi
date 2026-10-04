@@ -19,12 +19,12 @@ export default function Button({
   className = "",
 }: ButtonProps) {
   const base =
-    "inline-flex items-center gap-2 px-7 py-3.5 rounded-[var(--radius-sm)] text-sm font-semibold transition-all duration-[var(--dur-fast)] group";
+    "btn-shine font-display inline-flex items-center gap-2.5 px-7 py-3.5 rounded-[var(--radius-sm)] text-[13px] font-semibold uppercase tracking-[0.12em] transition-all duration-[var(--dur-fast)] group";
 
   const styles =
     variant === "primary"
-      ? "text-white shadow-[var(--shadow-accent)] hover:shadow-[0_0_0_1px_rgba(139,124,246,0.35),0_16px_50px_rgba(99,102,241,0.2)] hover:-translate-y-0.5"
-      : "border border-[var(--border-medium)] text-[var(--text-primary)] hover:border-[var(--accent-violet)]/40 hover:bg-white/[0.03] hover:-translate-y-0.5";
+      ? "text-white shadow-[var(--shadow-accent)] hover:shadow-[0_0_0_1px_rgba(120,150,255,0.5),0_14px_44px_rgba(70,100,255,0.4),inset_0_1px_0_rgba(255,255,255,0.22)] hover:-translate-y-0.5"
+      : "border border-[var(--border-medium)] text-[var(--text-primary)] bg-white/[0.02] hover:border-[rgba(56,214,255,0.5)] hover:bg-[rgba(56,214,255,0.05)] hover:shadow-[0_0_24px_rgba(56,214,255,0.12)] hover:-translate-y-0.5";
 
   const bg =
     variant === "primary"

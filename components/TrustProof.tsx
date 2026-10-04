@@ -15,20 +15,21 @@ export default function TrustProof() {
           const Icon = iconMap[item.label] ?? FiAward;
           const content = (
             <div
-              className="flex items-center gap-4 h-full rounded-[var(--radius-md)] p-5 md:p-6 card-lift"
-              style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)" }}
+              className="surface flex items-center gap-4 h-full rounded-[var(--radius-md)] p-5 md:p-6 card-lift"
             >
               <div
                 className="w-10 h-10 shrink-0 rounded-[var(--radius-sm)] flex items-center justify-center"
-                style={{ background: "rgba(139,124,246,0.12)", color: "var(--accent-violet)" }}
+                style={{
+                  background: "rgba(79,141,253,0.08)",
+                  border: "1px solid rgba(120,150,255,0.3)",
+                  color: "var(--accent-cyan)",
+                }}
               >
                 <Icon size={17} />
               </div>
               <div>
                 <p className="text-base md:text-lg font-bold gradient-text leading-tight">{item.value}</p>
-                <p className="text-xs mt-1 uppercase tracking-wider" style={{ color: "var(--text-tertiary)" }}>
-                  {item.label}
-                </p>
+                <p className="meta mt-1.5">{item.label}</p>
               </div>
             </div>
           );

@@ -15,8 +15,9 @@ export const nav = {
 
 export const hero = {
   eyebrow: "Final-year Information Systems student",
-  headline: "I build functional web products — and I'm ready to bring that to a team.",
-  sub: "Full-stack development, digital systems, and data-driven interfaces. Open to internships, agency roles, and freelance projects across web and digital products.",
+  headline: "BUILDING SYSTEMS, SOLVING PROBLEMS.",
+  headlineAccent: "MAKING WORK FLOW.",
+  sub: "Information Systems student building practical web applications with a focus on automation, usability, and real world impact.",
   ctaPrimary: { label: "View My Work", href: "#work" },
   ctaSecondary: { label: "Let's Work Together", href: "#contact" },
   credibility: "Information Systems Student @ Universitas Gunadarma",
@@ -39,6 +40,8 @@ export interface Project {
   role: string;
   image?: string;
   reportsLink?: string;
+  status?: string;
+  imagePosition?: string;
 }
 
 export const projects: Project[] = [
@@ -46,6 +49,7 @@ export const projects: Project[] = [
     slug: "ali-nursery",
     index: "01",
     kind: "system",
+    status: "Live in production",
     name: "Ali Nursery",
     tagline: "Digital Ordering & Inventory System",
     image: "/projects/ali/LoginPage.png",
@@ -70,16 +74,19 @@ export const projects: Project[] = [
     stack: ["React", "Node.js", "Express", "MySQL"],
     role: "Designed and built end-to-end — architecture, database, API, frontend, and deployment.",
     outcome:
-      "A production system live on Vercel and Railway, replacing manual order and stock tracking with a single source of truth the business can rely on.",
+      "Live in production on Vercel and Railway. Orders and stock are now tracked in one place instead of by hand.",
   },
   {
     slug: "college-practicum",
     index: "02",
     kind: "data",
+    status: "Coursework · 6 courses",
+    image: "/CoverPraktikum.jpeg",
+    imagePosition: "50% 62%",
     name: "College Practicum Projects",
     tagline: "Applied Coursework — Data, Modeling & Interface Design",
     problem:
-      "Coursework across data mining, data science, systems modeling, and interface design tends to stay siloed — each assignment graded and forgotten, with no single place showing how the skills connect.",
+      "Lab work from six courses, each assignment graded and filed away separately. Collected here to show how data mining, visualization, modeling, and interface design connect.",
     solutionSolution:
       "A collection of hands-on lab work across six courses, applying data mining, data visualization, systems modeling, and interface design to real datasets and case scenarios.",
     system: [
@@ -108,22 +115,22 @@ export const projects: Project[] = [
 export const capabilities = [
   {
     title: "Web Development",
-    desc: "Building websites and web apps end-to-end — from layout to logic, functional and easy to use.",
+    desc: "Full-stack apps built end to end: React frontends, Node/Express APIs, MySQL databases.",
     icon: "code",
   },
   {
     title: "Digital Systems",
-    desc: "Ordering flows, dashboards, and internal tools that replace manual, repetitive work.",
+    desc: "Ordering flows, inventory checks, and admin dashboards — the kind of tool that replaces manual tracking.",
     icon: "layers",
   },
   {
     title: "Data & Analytics",
-    desc: "Turning raw data into dashboards and reports that are actually easy to read and act on.",
+    desc: "Cleaning, clustering, and visualizing data with Python, Weka, and Power BI.",
     icon: "chart",
   },
   {
     title: "Digital Experience",
-    desc: "UI/UX and digital presence work — giving a product or brand a consistent, usable face.",
+    desc: "Interface prototyping in Figma, with usability in mind.",
     icon: "figma",
   },
 ];
@@ -161,6 +168,7 @@ export const organizations = [
   {
     role: "Staff PSDM (Pengembangan Sumber Daya Manusia)",
     org: "BEM FIKTI Universitas Gunadarma",
+    social: { handle: "@ug_bemfikti", href: "https://www.instagram.com/ug_bemfikti" },
     period: "Dec 2024 — Dec 2025",
     points: [
       "Supported student development programs through activity coordination, internal communication, and program execution.",
@@ -171,6 +179,7 @@ export const organizations = [
   {
     role: "Head of Operations",
     org: "Gunadarma Olympiad Committee",
+    social: { handle: "@olimpiade.ug", href: "https://www.instagram.com/olimpiade.ug" },
     period: "Apr 2025 — Aug 2025",
     points: [
       "Led operational coordination, making sure technical and non-technical needs ran according to plan.",
@@ -181,7 +190,8 @@ export const organizations = [
   {
     role: "Chairperson",
     org: "Cyber Space 2024",
-    period: "2024",
+    social: { handle: "@cs.salemba", href: "https://www.instagram.com/cs.salemba" },
+    period: "Sept 2024 - Oct 2024",
     points: [
       "Led an independent, region-wide annual campus event as chairperson, overseeing planning and execution.",
       "Coordinated cross-functional teams and external stakeholders to deliver the event end-to-end.",
@@ -240,27 +250,27 @@ export const process = [
   {
     index: "01",
     title: "Discover",
-    desc: "We talk through the business, the goal, and who it's actually for — before any design or code.",
+    desc: "Understand the business, who uses the system, and what it replaces.",
   },
   {
     index: "02",
     title: "Plan",
-    desc: "I map the scope, user flow, and technical approach so there are no surprises once building starts.",
+    desc: "Define scope, user flow, and data model before writing code.",
   },
   {
     index: "03",
     title: "Build",
-    desc: "Design and development happen together — the product takes shape, and you see it as it grows.",
+    desc: "Frontend, API, and database built together, with working versions shared along the way.",
   },
   {
     index: "04",
     title: "Refine",
-    desc: "I test against real use, fix what doesn't hold up, and tighten the experience before it ships.",
+    desc: "Test with real use cases, fix what breaks, tidy the interface.",
   },
   {
     index: "05",
     title: "Deliver",
-    desc: "Launch, handoff, and documentation — so the product is yours to run, not just yours to own.",
+    desc: "Deploy, hand over, and document so it can be maintained.",
   },
 ];
 
@@ -270,15 +280,15 @@ export const whoIWorkWith = {
   items: [
     {
       title: "A company or agency hiring for an internship or entry-level dev role",
-      desc: "I'm comfortable across the stack — frontend, backend, and the database in between — and I pick things up fast.",
+      desc: "I've built across the stack — React, Express, MySQL — and I'm still learning on every project.",
     },
     {
       title: "A small business or founder going digital",
-      desc: "You need a website, ordering system, or dashboard to replace something manual, and want it built properly.",
+      desc: "You have a manual process — orders, stock, reports — and want a working web tool for it.",
     },
     {
       title: "Someone with data but no easy way to read it",
-      desc: "You have the numbers, just not a way to see them clearly — I can turn that into something usable.",
+      desc: "Raw data in spreadsheets or databases, no clear view of it. I can build dashboards and reports in Python or Power BI.",
     },
   ],
 };
@@ -291,7 +301,7 @@ export const trust = [
 
 export const finalCta = {
   headline: "Looking for someone to build with, or bring onto the team?",
-  sub: "I'm open to internships, entry-level roles, and freelance projects — let's talk about what you need.",
+  sub: "Open to internships, entry-level roles, and freelance projects. Tell me what you need.",
   cta: { label: "Let's Talk", href: "https://instagram.com/alfifauzi__" },
 };
 

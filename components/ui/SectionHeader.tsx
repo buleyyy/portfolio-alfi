@@ -18,15 +18,15 @@ export default function SectionHeader({
   return (
     <div className={`scroll-animate max-w-2xl ${alignCls} ${className}`}>
       <div className="inline-flex items-center gap-3">
-        <span className="h-[2px] w-6 rounded-full" style={{ backgroundImage: "var(--accent-gradient)" }} />
         <span
-          className="text-xs uppercase tracking-[0.25em] font-semibold"
-          style={{ color: "var(--accent-violet)" }}
-        >
+          className="h-px w-8"
+          style={{ background: "linear-gradient(90deg, var(--accent-cyan), transparent)" }}
+        />
+        <span className="meta" style={{ color: "var(--accent-cyan)", letterSpacing: "0.22em" }}>
           {eyebrow}
         </span>
       </div>
-      <h2 className="text-4xl md:text-5xl font-bold mt-4 tracking-tight leading-[1.1]">
+      <h2 className="text-4xl md:text-5xl font-bold mt-4 tracking-tight leading-[1.05]">
         {title}
       </h2>
       {sub && (

@@ -2,6 +2,7 @@
 
 import { useScrollAnimations } from "./useInView";
 import Navbar from "@/components/Navbar";
+import AmbientBackground from "@/components/AmbientBackground";
 import Hero from "@/components/Hero";
 import SelectedWork from "@/components/SelectedWork";
 import Capabilities from "@/components/Capabilities";
@@ -16,7 +17,8 @@ export default function Home() {
   useScrollAnimations();
 
   return (
-    <div className="min-h-screen" style={{ background: "var(--bg)", color: "var(--text-primary)" }}>
+    <div className="min-h-screen" style={{ color: "var(--text-primary)" }}>
+      <AmbientBackground />
       <Navbar />
       <Hero />
       <SelectedWork />

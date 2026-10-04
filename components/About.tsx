@@ -1,7 +1,7 @@
 import SectionHeader from "@/components/ui/SectionHeader";
 import { aboutStory, organizations, education, otherProjects } from "@/lib/content";
-import { FiExternalLink } from "react-icons/fi";
-import Image from "next/image";
+import { FiExternalLink, FiInstagram } from "react-icons/fi";
+import PhotoGrid from "@/components/ui/PhotoGrid";
 
 export default function About() {
   return (
@@ -111,9 +111,26 @@ export default function About() {
                   style={{ background: "var(--bg-elevated-2)", border: "1px solid var(--border-subtle)" }}
                 >
                   <span className="absolute top-0 left-0 right-0 h-[2px]" style={{ backgroundImage: "var(--accent-gradient)" }} />
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                  <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
                     <p className="text-sm font-bold">{o.role}</p>
-                    <span className="text-xs" style={{ color: "var(--text-tertiary)" }}>{o.period}</span>
+                    <div className="flex flex-col items-start sm:items-end gap-2">
+                      <span className="text-xs" style={{ color: "var(--text-tertiary)" }}>{o.period}</span>
+                      {o.social && (
+                        <a
+                          href={o.social.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn-outline meta inline-flex items-center gap-2 px-3 py-1.5 rounded-[var(--radius-sm)]"
+                          style={{
+                            border: "1px solid var(--border-medium)",
+                            color: "var(--text-secondary)",
+                          }}
+                        >
+                          <FiInstagram size={12} />
+                          {o.social.handle}
+                        </a>
+                      )}
+                    </div>
                   </div>
                   <p className="text-sm mt-0.5" style={{ color: "var(--accent-blue)" }}>{o.org}</p>
                   <ul className="mt-3 space-y-1.5">
@@ -124,19 +141,7 @@ export default function About() {
                       </li>
                     ))}
                   </ul>
-                  {o.photos && o.photos.length > 0 && (
-                    <div className="mt-4 grid grid-cols-3 gap-2">
-                      {o.photos.map((src) => (
-                        <div
-                          key={src}
-                          className="relative aspect-[4/3] rounded-[var(--radius-sm)] overflow-hidden"
-                          style={{ border: "1px solid var(--border-subtle)" }}
-                        >
-                          <Image src={src} alt={o.org} fill className="object-cover" />
-                        </div>
-                      ))}
-                    </div>
-                  )}
+                  {o.photos && o.photos.length > 0 && <PhotoGrid photos={o.photos} label={o.org} />}
                 </div>
               ))}
             </div>

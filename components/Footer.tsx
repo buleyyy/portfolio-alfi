@@ -12,7 +12,7 @@ export default function Footer() {
     <footer className="px-6 md:px-10 py-12" style={{ borderTop: "1px solid var(--border-subtle)" }}>
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
         <div>
-          <p className="text-lg font-bold">{footer.name}</p>
+          <p className="font-display text-lg font-bold uppercase tracking-[0.08em]">{footer.name}</p>
           <p className="text-sm mt-1" style={{ color: "var(--text-secondary)" }}>
             {footer.positioning}
           </p>
@@ -34,7 +34,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={s.label}
-              className="w-9 h-9 rounded-[var(--radius-sm)] flex items-center justify-center transition-all hover:-translate-y-0.5"
+              className="btn-outline w-9 h-9 rounded-[var(--radius-sm)] flex items-center justify-center"
               style={{
                 border: "1px solid var(--border-medium)",
                 color: "var(--text-secondary)",
@@ -50,12 +50,8 @@ export default function Footer() {
         className="max-w-6xl mx-auto mt-10 pt-6 flex flex-col md:flex-row justify-between items-center gap-3"
         style={{ borderTop: "1px solid var(--border-subtle)" }}
       >
-        <p className="text-xs" style={{ color: "var(--text-tertiary)" }}>
-          © 2026 {footer.name}. All rights reserved.
-        </p>
-        <p className="text-xs" style={{ color: "var(--text-tertiary)" }}>
-          Freelance via Fiverr &amp; Fastwork
-        </p>
+        <p className="meta">© 2026 {footer.name}. All rights reserved.</p>
+        <p className="meta">Built with Next.js · Deployed on Vercel</p>
       </div>
     </footer>
   );

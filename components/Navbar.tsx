@@ -35,13 +35,15 @@ export default function Navbar() {
       }`}
       style={
         scrolled
-          ? { background: "rgba(10,10,13,0.72)", borderColor: "var(--border-subtle)" }
+          ? { background: "rgba(5,6,15,0.78)", borderColor: "var(--border-subtle)" }
           : undefined
       }
     >
       <div className="max-w-6xl mx-auto flex justify-between items-center px-6 md:px-10 py-5">
-        <Link href="#" className="text-lg font-bold tracking-tight">
-          Alfi <span style={{ color: "var(--text-tertiary)" }}>Fauzi</span>
+        <Link href="#" className="flex items-center gap-3">
+          <span className="font-display text-base font-bold uppercase tracking-[0.1em]">
+            Alfi <span style={{ color: "var(--text-tertiary)" }}>Fauzi</span>
+          </span>
         </Link>
 
         <div className="hidden md:flex items-center gap-9">
@@ -49,7 +51,7 @@ export default function Navbar() {
             <a
               key={l.href}
               href={l.href}
-              className="relative text-sm font-medium py-1 transition-colors"
+              className="nav-link font-display relative text-[12px] font-medium uppercase tracking-[0.16em] py-1 transition-colors"
               style={{
                 color:
                   activeSection === l.href.slice(1)
@@ -61,15 +63,19 @@ export default function Navbar() {
               {activeSection === l.href.slice(1) && (
                 <span
                   className="absolute -bottom-1 left-0 right-0 h-px rounded-full"
-                  style={{ background: "var(--accent-gradient)" }}
+                  style={{ background: "var(--accent-gradient-text)" }}
                 />
               )}
             </a>
           ))}
           <a
             href={nav.cta.href}
-            className="px-5 py-2.5 rounded-[var(--radius-sm)] text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
-            style={{ backgroundImage: "var(--accent-gradient)" }}
+            className="btn-shine font-display px-5 py-2.5 rounded-[var(--radius-sm)] text-[12px] font-semibold uppercase tracking-[0.14em] text-white transition-all hover:-translate-y-0.5"
+            style={{
+              border: "1px solid rgba(120,150,255,0.45)",
+              background: "rgba(79,141,253,0.1)",
+              boxShadow: "0 0 24px rgba(79,141,253,0.14)",
+            }}
           >
             {nav.cta.label}
           </a>
@@ -99,7 +105,7 @@ export default function Navbar() {
         className="md:hidden overflow-hidden transition-all duration-500 backdrop-blur-xl"
         style={{
           maxHeight: mobileMenu ? "20rem" : 0,
-          background: "rgba(10,10,13,0.9)",
+          background: "rgba(5,6,15,0.94)",
           borderTop: mobileMenu ? "1px solid var(--border-subtle)" : "none",
         }}
       >
@@ -109,7 +115,7 @@ export default function Navbar() {
               key={l.href}
               href={l.href}
               onClick={() => setMobileMenu(false)}
-              className="block py-2.5 text-sm font-medium"
+              className="font-display block py-2.5 text-[13px] font-medium uppercase tracking-[0.14em]"
               style={{ color: "var(--text-secondary)" }}
             >
               {l.label}
@@ -118,7 +124,7 @@ export default function Navbar() {
           <a
             href={nav.cta.href}
             onClick={() => setMobileMenu(false)}
-            className="block mt-3 text-center px-5 py-3 rounded-[var(--radius-sm)] text-sm font-semibold text-white"
+            className="font-display block mt-3 text-center px-5 py-3 rounded-[var(--radius-sm)] text-[13px] font-semibold uppercase tracking-[0.12em] text-white"
             style={{ backgroundImage: "var(--accent-gradient)" }}
           >
             {nav.cta.label}
