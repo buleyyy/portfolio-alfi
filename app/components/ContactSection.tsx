@@ -153,7 +153,7 @@ export default function ContactSection() {
                           <span className="font-label text-label-sm text-light-on-surface-variant">
                             {social.label}
                           </span>
-                          <span className="truncate font-body text-body-md text-light-on-surface">
+                          <span className="break-words font-body text-body-md text-light-on-surface [overflow-wrap:anywhere]">
                             {social.handle}
                           </span>
                         </span>
@@ -265,7 +265,7 @@ export default function ContactSection() {
             </span>
             <span className="font-body text-body-md text-royal-blue">.dev</span>
           </a>
-          <p className="font-body text-body-md text-light-on-surface-variant">
+          <p className="text-center font-body text-body-md text-light-on-surface-variant text-balance">
             © {new Date().getFullYear()} {site.name} · Information Systems
             student, full-stack &amp; data
           </p>

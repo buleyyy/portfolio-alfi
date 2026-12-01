@@ -57,13 +57,13 @@ export default function PortfolioSection({
           </span>
           <h2
             {...reveal("up", 90)}
-            className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-background"
+            className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-background text-balance"
           >
             Selected work, built end to end
           </h2>
           <p
             {...reveal("up", 180)}
-            className="max-w-2xl font-body text-body-lg text-light-on-surface-variant text-pretty"
+            className="max-w-2xl font-body text-body-lg text-light-on-surface-variant text-balance"
           >
             Full-stack systems, brand and product work, applied coursework, and
             leadership — each card opens the full story. Pick a folder above to

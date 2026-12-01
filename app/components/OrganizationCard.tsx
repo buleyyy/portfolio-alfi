@@ -54,7 +54,7 @@ export default function OrganizationCard({
 
       <div className="flex flex-1 flex-col gap-3 p-5">
         <div className="flex items-start justify-between gap-3">
-          <h3 className="font-headline text-title-lg text-light-on-surface">
+          <h3 className="font-headline text-title-lg leading-snug text-light-on-surface text-balance">
             {organization.name}
           </h3>
           <span

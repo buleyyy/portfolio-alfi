@@ -43,18 +43,11 @@ const stats = [
     note: "Chairman, Cyberspace 2024 · Head of Operations, Olimpiade Gunadarma",
   },
   {
-    to: 45,
-    decimals: 0,
-    prefix: "~",
-    label: "People coordinated",
-    note: "Committee members across 6 event divisions",
-  },
-  {
-    to: 1,
+    to: 3,
     decimals: 0,
     prefix: "",
-    label: "Real-client capstone",
-    note: "Backend for PT Synergy Solusi Utama",
+    label: "Clients",
+    note: "Backend for Sopinsya, backend rental management M Nur, fullstack Ali Nursery",
   },
 ];
 
@@ -415,7 +408,7 @@ export default function Home() {
                         <span className="font-label text-label-sm uppercase tracking-[0.22em] text-white">
                           Alter Ego
                         </span>
-                        <p className="font-body text-body-md text-dark-on-surface-variant">
+                        <p className="font-body text-body-md leading-relaxed text-dark-on-surface-variant text-pretty">
                           Creative mode: design &amp; code
                         </p>
                       </div>
@@ -429,7 +422,7 @@ export default function Home() {
                     />
                   </div>
                   <span className="font-label text-label-sm text-dark-outline">
-                    Gerakkan kursor ke foto
+                
                   </span>
                 </div>
               </div>
@@ -458,12 +451,12 @@ export default function Home() {
             aria-label="Highlights"
             className="relative z-10 mx-auto max-w-6xl px-page-margin pb-section lg:pb-section-lg"
           >
-            <div className="grid grid-cols-2 gap-gutter-lg lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-gutter-lg md:grid-cols-3">
               {stats.map((stat, index) => (
                 <div
                   key={stat.label}
                   {...reveal("up", index * 90)}
-                  className="rounded-xl border border-dark-outline-variant bg-dark-surface-container-low/70 p-5 text-center backdrop-blur-md"
+                  className="flex h-full flex-col items-center rounded-xl border border-dark-outline-variant bg-dark-surface-container-low/70 p-6 text-center backdrop-blur-md"
                 >
                   <CountUp
                     to={stat.to}
@@ -471,10 +464,10 @@ export default function Home() {
                     prefix={stat.prefix}
                     className="block font-display text-display-lg-mobile tabular-nums text-on-royal-blue md:text-display-lg"
                   />
-                  <span className="mt-1 block font-label text-label-sm uppercase tracking-[0.16em] text-dark-on-surface">
+                  <span className="mt-2 block font-label text-label-sm uppercase tracking-[0.16em] text-dark-on-surface">
                     {stat.label}
                   </span>
-                  <span className="mt-1.5 block font-body text-body-md text-dark-on-surface-variant text-pretty">
+                  <span className="mt-2 block max-w-[30ch] font-body text-body-md leading-relaxed text-dark-on-surface-variant text-balance">
                     {stat.note}
                   </span>
                 </div>
@@ -508,25 +501,25 @@ export default function Home() {
                     onClick={() => openFolder(folder.key)}
                     aria-pressed={active}
                     aria-label={`Open ${folder.title} folder, ${items.length} items`}
-                    className="folder-card group relative block pt-4 text-left focus-visible:outline-none"
+                    className="folder-card group relative flex h-full flex-col pt-4 text-left focus-visible:outline-none"
                   >
                     {/* folder tab */}
                     <div className="ml-6 h-4 w-28 rounded-t-md border-x border-t border-dark-outline-variant bg-dark-surface-container-high/90 transition-colors group-hover:border-dark-outline" />
 
                     {/* front cover */}
                     <div
-                      className={`relative rounded-xl border bg-dark-surface-container-low/80 p-5 pt-8 shadow-xl backdrop-blur-md transition-colors ${
+                      className={`relative flex flex-1 flex-col rounded-xl border bg-dark-surface-container-low/80 p-5 pt-8 shadow-xl backdrop-blur-md transition-colors ${
                         active
                           ? "border-royal-blue/70 bg-dark-surface-container/90"
                           : "border-dark-outline-variant group-hover:border-dark-outline"
                       }`}
                     >
                       <div
-                        className="folder-flap pointer-events-none absolute inset-x-0 bottom-0 h-24 rounded-b-xl rounded-t-[20px] border-t border-white/10 bg-gradient-to-b from-dark-surface-container-high/85 to-dark-surface-container/95"
+                        className="folder-flap pointer-events-none absolute inset-x-0 bottom-0 h-14 rounded-b-xl rounded-t-[16px] border-t border-white/10 bg-gradient-to-b from-dark-surface-container-high/85 to-dark-surface-container/95"
                         aria-hidden="true"
                       />
 
-                      <div className="relative z-10 flex flex-col gap-gutter-sm">
+                      <div className="relative z-10 flex flex-1 flex-col gap-gutter-sm">
                         <div className="flex items-start justify-between gap-3">
                           <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-dark-outline-variant bg-dark-surface-container text-royal-blue">
                             <FolderIcon className="h-5 w-5" />
@@ -534,14 +527,14 @@ export default function Home() {
                           <ArrowUpRight className="mt-1 h-5 w-5 text-dark-outline transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-royal-blue" />
                         </div>
 
-                        <h4 className="font-headline text-title-lg text-dark-on-surface">
+                        <h4 className="font-headline text-title-lg leading-snug text-dark-on-surface text-balance">
                           {folder.title}
                         </h4>
-                        <p className="font-body text-body-md text-dark-on-surface-variant">
+                        <p className="font-body text-body-md text-dark-on-surface-variant text-pretty">
                           {folder.description}
                         </p>
 
-                        <div className="mt-1 flex items-center justify-between">
+                        <div className="mt-auto flex items-center justify-between pt-3">
                           <span className="font-label text-label-sm text-dark-outline">
                             {items.length} items
                           </span>

@@ -16,7 +16,7 @@ const instrumentSans = Instrument_Sans({
 });
 
 const siteUrl = "https://portfolio-alfi-flame.vercel.app";
-const title = "Alfi Fauzi — Digital Products for Growing Businesses";
+const title = "Alfi Fauzi";
 const description =
   "I build digital products that move businesses forward — full-stack web development, digital systems, data analytics, and digital experiences for businesses and growing brands.";
 
@@ -79,7 +79,10 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
   },
 };
 

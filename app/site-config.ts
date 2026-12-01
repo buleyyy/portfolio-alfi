@@ -132,7 +132,7 @@ export const site = {
   heroEyebrow: "Final-Year Information Systems Student",
   heroSubtitle:
     "Information Systems student building practical web applications with a focus on automation, usability, and real-world impact.",
-  bio: "I'm a final-year Information Systems student at Universitas Gunadarma (3.75 GPA), with interests spanning IT support, information systems, data analytics, business and digital transformation, and UI/UX. My technical projects run on Python, Google Colab, Weka, SQL, UML, and Figma — from UMKM ordering systems and e-wallet spending analytics to an IT troubleshooting knowledge base. Outside coursework, I've handled people coordination and event operations in campus organizations, and completed IBM SkillsBuild coursework on data classification plus Dicoding's intro to AI.",
+  bio: "I'm a final-year Information Systems student at Universitas Gunadarma (3.75 GPA), with interests spanning IT support, information systems, data analytics, business and digital transformation, and UI/UX. My technical projects run on Python, Google Colab, Weka, SQL, UML, and Figma — from UMKM ordering systems to an IT troubleshooting knowledge base. Outside coursework, I've handled people coordination and event operations in campus organizations, and completed IBM SkillsBuild coursework on data classification plus Dicoding's intro to AI.",
   location: "Indonesia",
   email: "alfifauzinur@gmail.com",
   // File CV ada di folder public/
@@ -443,34 +443,6 @@ export const site = {
           "Make fixes easy to look up in one structured place.",
         ],
         process: ["Organised as a Notion knowledge base by problem type."],
-      },
-    },
-
-    /* --------------------- 6. E-WALLET SPENDING ANALYTICS --------------------- */
-    {
-      slug: "e-wallet-spending-analytics",
-      title: "E-Wallet Spending Analytics",
-      category: "projects",
-      status: "Completed",
-      year: "2025",
-      description:
-        "Exploratory analysis of personal e-wallet transactions to see where spending actually goes, built with Python in Google Colab.",
-      tags: ["Python", "Colab", "Pandas"],
-      thumbnail: { from: "#4338CA", to: "#0B0F17", monogram: "EW" },
-      images: {
-        cover: undefined,
-        // cover: "/assets/projects/e-wallet-spending-analytics/cover.jpg",
-        gallery: [],
-      },
-      detail: {
-        objectives: [
-          "Map where personal e-wallet spending actually goes.",
-          "Explore the transaction data hands-on with Python in Google Colab.",
-        ],
-        process: [
-          "Transaction data prepared in Python (Google Colab).",
-          "Exploratory analysis of spending categories.",
-        ],
       },
     },
 
