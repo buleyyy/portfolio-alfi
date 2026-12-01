@@ -144,7 +144,9 @@ export default function ContactSection() {
                           social.href.startsWith("mailto") ? undefined : "_blank"
                         }
                         rel="noopener noreferrer"
-                        className="group flex items-center gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 transition-all hover:-translate-y-0.5 hover:border-royal-blue/50 hover:shadow-md"
+                        className={`group flex items-center gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 transition-all hover:-translate-y-0.5 hover:border-royal-blue/50 hover:shadow-md ${
+                          social.icon === "gmail" ? "sm:col-span-2" : ""
+                        }`}
                       >
                         <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-light-surface-container text-light-on-surface-variant transition-colors group-hover:bg-royal-blue group-hover:text-white">
                           <Icon className="h-4 w-4" />
@@ -153,7 +155,11 @@ export default function ContactSection() {
                           <span className="font-label text-label-sm text-light-on-surface-variant">
                             {social.label}
                           </span>
-                          <span className="break-words font-body text-body-md text-light-on-surface [overflow-wrap:anywhere]">
+                          <span
+                            className={`font-body text-body-md text-light-on-surface [overflow-wrap:anywhere] ${
+                              social.icon === "gmail" ? "sm:whitespace-nowrap" : "break-words"
+                            }`}
+                          >
                             {social.handle}
                           </span>
                         </span>

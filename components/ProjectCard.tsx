@@ -138,6 +138,23 @@ export default function ProjectCard({
           </button>
 
           <StackChips stack={project.stack} />
+
+          {project.reportsLink && (
+            <a
+              href={project.reportsLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-outline meta inline-flex items-center gap-2 px-4 py-2.5 rounded-[var(--radius-sm)]"
+              style={{
+                background: "var(--bg-elevated-2)",
+                border: "1px solid var(--border-medium)",
+                color: "var(--text-primary)",
+              }}
+            >
+              <FiExternalLink size={14} />
+              View Reports on Drive
+            </a>
+          )}
         </div>
       </div>
 
@@ -258,26 +275,6 @@ export default function ProjectCard({
             </p>
             <StackChips stack={project.stack} />
           </div>
-
-          {/* Reports link — Drive folder, only if provided */}
-          {project.reportsLink && (
-            <div>
-              <a
-                href={project.reportsLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-outline meta inline-flex items-center gap-2 px-4 py-2.5 rounded-[var(--radius-sm)]"
-                style={{
-                  background: "var(--bg-elevated-2)",
-                  border: "1px solid var(--border-medium)",
-                  color: "var(--text-primary)",
-                }}
-              >
-                <FiExternalLink size={14} />
-                View Reports on Drive
-              </a>
-            </div>
-          )}
 
           {/* Project preview gallery — Ali Nursery only, real screenshots */}
           {isAliNursery && (

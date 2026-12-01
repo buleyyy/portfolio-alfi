@@ -169,7 +169,7 @@ export const organizations = [
     role: "Staff PSDM (Pengembangan Sumber Daya Manusia)",
     org: "BEM FIKTI Universitas Gunadarma",
     social: { handle: "@ug_bemfikti", href: "https://www.instagram.com/ug_bemfikti" },
-    period: "Dec 2024 — Dec 2025",
+    period: "December 2024 — December 2025",
     points: [
       "Supported student development programs through activity coordination, internal communication, and program execution.",
       "Helped plan and evaluate activities to improve member engagement and team coordination.",
@@ -180,7 +180,7 @@ export const organizations = [
     role: "Head of Operations",
     org: "Gunadarma Olympiad Committee",
     social: { handle: "@olimpiade.ug", href: "https://www.instagram.com/olimpiade.ug" },
-    period: "Apr 2025 — Aug 2025",
+    period: "April 2025 — August 2025",
     points: [
       "Led operational coordination, making sure technical and non-technical needs ran according to plan.",
       "Organized workflows, task delegation, and cross-team communication from preparation through execution.",
@@ -191,7 +191,7 @@ export const organizations = [
     role: "Chairperson",
     org: "Cyber Space 2024",
     social: { handle: "@cs.salemba", href: "https://www.instagram.com/cs.salemba" },
-    period: "Sept 2024 - Oct 2024",
+    period: "September 2024 - October 2024",
     points: [
       "Led an independent, region-wide annual campus event as chairperson, overseeing planning and execution.",
       "Coordinated cross-functional teams and external stakeholders to deliver the event end-to-end.",

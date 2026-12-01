@@ -16,7 +16,11 @@ import TopoLines from "./TopoLines";
 
 function isSafeLink(href?: string) {
   if (!href) return false;
-  return /^https?:\/\/\S+$/i.test(href) || href.startsWith("mailto:");
+  return (
+    /^https?:\/\/\S+$/i.test(href) ||
+    href.startsWith("mailto:") ||
+    /^\/(?!\/)\S*$/.test(href)
+  );
 }
 
 function Section({

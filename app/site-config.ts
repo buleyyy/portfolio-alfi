@@ -133,7 +133,7 @@ export const site = {
   heroSubtitle:
     "Information Systems student building practical web applications with a focus on automation, usability, and real-world impact.",
   bio: "I'm a final-year Information Systems student at Universitas Gunadarma (3.75 GPA), with interests spanning IT support, information systems, data analytics, business and digital transformation, and UI/UX. My technical projects run on Python, Google Colab, Weka, SQL, UML, and Figma — from UMKM ordering systems to an IT troubleshooting knowledge base. Outside coursework, I've handled people coordination and event operations in campus organizations, and completed IBM SkillsBuild coursework on data classification plus Dicoding's intro to AI.",
-  location: "Indonesia",
+  location: "Jakarta, Indonesia",
   email: "alfifauzinur@gmail.com",
   // File CV ada di folder public/
   cvUrl: "/CV_Alfi.pdf",
@@ -175,21 +175,39 @@ export const site = {
     {
       slug: "bem-fikti",
       name: "BEM FIKTI Gunadarma",
-      position: "Staff PSDM (Human Resource Development)",
+      position: "PSDM Staff (Human Resource Development)",
       period: "December 2024 — December 2025",
-      focus: "Human resource development",
+      focus: "People Management, Internal Problem Solving & Organizational Development",
       description:
-        "Student executive board of FIKTI Gunadarma — the faculty-level student body for Computer Science & Information Technology — working in the people development division (PSDM).",
+        "Contributed to the Human Resource Development department of BEM FIKTI Gunadarma, focusing on internal organizational problem-solving and human resource management to support team effectiveness and organizational development.",
       responsibilities: [
-        "People development work within the faculty student executive board (PSDM).",
+        "Addressed internal organizational issues through communication, coordination, and problem-solving.",
+        "Supported human resource management and internal team coordination.",
+        "Helped identify and address challenges affecting member engagement and team effectiveness.",
+        "Contributed to maintaining a collaborative and productive organizational environment.",
+        "Supported internal processes to strengthen team dynamics and organizational performance.",
       ],
-      impact: [],
+      impact: [
+        "Internal Problem Solving",
+        "Human Resource Management",
+        "Organizational Development",
+      ],
       documentationUrl: "",
-      links: [],
-      photos: [],
+      links: [
+        {
+          kind: "reference",
+          label: "Instagram @ug_bemfikti",
+          href: "https://www.instagram.com/ug_bemfikti",
+        },
+      ],
+      photos: [
+        "/organizations/StaffBEMFIKTI.JPG",
+        "/organizations/VolunAcaraFiktiSpace.jpg",
+        "/organizations/BEMFiktiRapat.jpeg",
+      ],
       thumbnail: { from: "#33467E", to: "#0B0F17", monogram: "BEM" },
       images: {
-        cover: undefined,
+        cover: "/organizations/StaffBEMFIKTI.JPG",
         // cover: "/assets/organizations/bem-fikti/cover.jpg",
         gallery: [],
       },
@@ -197,19 +215,44 @@ export const site = {
     {
       slug: "olimpiade-gunadarma",
       name: "Olimpiade Gunadarma",
-      position: "Head of Operations",
+      position: "Head of Operations & Field Coordinator",
       period: "March 2025 — September 2025",
-      focus: "Event operations & division coordination",
+      focus: "Event Operations, Team Leadership & On-site Coordination",
       description:
-        "Operations lead for a university-level olympiad, coordinating the divisions that run the event end to end.",
-      responsibilities: ["Coordinated operations across 6 event divisions."],
-      impact: ["6 divisions coordinated", "~45 committee members"],
-      documentationUrl: "",
-      links: [],
-      photos: [],
+        "Led the operational preparation and execution of a university-level olympiad, overseeing 4 operational divisions with approximately 150 staff members. Also appointed as Field Coordinator, responsible for managing on-site operations and ensuring the event ran smoothly from the opening day through its final day.",
+      responsibilities: [
+        "Led and coordinated 4 divisions under the Operations Department, overseeing approximately 150 staff members.",
+        "Managed pre-event operational preparations to ensure organizational and logistical readiness.",
+        "Coordinated operational requirements and aligned responsibilities across divisions before the event.",
+        "Appointed as Field Coordinator to oversee on-site activities and coordinate event execution throughout all event days.",
+        "Monitored operational progress, managed field coordination, and addressed execution challenges to maintain smooth event operations.",
+        "Ensured coordination between operational teams throughout the event, from opening day to closing day.",
+      ], 
+      impact: [
+        "4 Operational Divisions",
+        "150 Staff Members",
+        "End-to-End Event Execution",
+      ], 
+      links: [
+        {
+          kind: "reference",
+          label: "Instagram @olimpiade.ug",
+          href: "https://www.instagram.com/olimpiade.ug",
+        },
+        {
+          kind: "reference",
+          label: "View Certificate",
+          href: "/assets/organizations/olimpiade-gunadarma/certified_olim_gunadarma.png",
+        },
+      ],
+      photos: [
+        "/organizations/OlimpiadeGunadarma.JPG",
+        "/organizations/OlimpiadeGunadarmaRapat.JPG",
+        "/organizations/OlimpiadeGunadarma3.jpg",
+      ],
       thumbnail: { from: "#2563EB", to: "#0B0F17", monogram: "OG" },
       images: {
-        cover: undefined,
+        cover: "/organizations/OlimpiadeGunadarma.JPG",
         // cover: "/assets/organizations/olimpiade-gunadarma/cover.jpg",
         gallery: [],
       },
@@ -217,21 +260,39 @@ export const site = {
     {
       slug: "cyberspace-2024",
       name: "Cyberspace 2024",
-      position: "Chairman / Ketua Pelaksana",
-      period: "September 2024 — December 2024",
-      focus: "Event leadership",
+      position: "Project Manager / Event Chairperson (Ketua Pelaksana)",
+      period: "October 2024 - November 2024",
+      focus: "Event Leadership, Project Management & Team Coordination",
       description:
-        "Chairman of Cyber Space 2024, a region-wide annual campus event, leading the organizing committee as ketua pelaksana.",
+        "Led the organizing committee of Cyberspace 2024, overseeing a team of approximately 45 members across 6 divisions. Responsible for coordinating the committee and ensuring the event's planning and execution stayed aligned with its objectives.",
       responsibilities: [
-        "Led the organizing committee as chairman / ketua pelaksana.",
+        "Led and coordinated approximately 45 committee members across 6 divisions.",
+        "Oversaw cross-divisional coordination and delegated responsibilities to ensure effective collaboration.",
+        "Monitored project progress and coordinated task execution across divisions.",
+        "Facilitated communication and decision-making throughout the event preparation.",
+        "Supervised overall event execution to ensure alignment with the established plans.",
       ],
-      impact: ["Region-wide annual campus event"],
+      impact: [
+        "6 Divisions Coordinated",
+        "45 Committee Members",
+        "End-to-End Event Leadership",
+      ],
       documentationUrl: "",
-      links: [],
-      photos: [],
+      links: [
+        {
+          kind: "reference",
+          label: "Instagram @cs.salemba",
+          href: "https://www.instagram.com/cs.salemba",
+        },
+      ],
+      photos: [
+        "/organizations/KetuaEventCyberSpace.JPG",
+        "/organizations/CyberSpace2.jpg",
+        "/organizations/CyberSpace3_260821_1.jpg",
+      ],
       thumbnail: { from: "#943700", to: "#2B1206", monogram: "CS" },
       images: {
-        cover: undefined,
+        cover: "/organizations/KetuaEventCyberSpace.JPG",
         // cover: "/assets/organizations/cyberspace-2024/cover.jpg",
         gallery: [],
       },
@@ -394,7 +455,16 @@ export const site = {
       thumbnail: { from: "#2563EB", to: "#0B0F17", monogram: "AN" },
       images: {
         cover: "/assets/projects/ali-nursery/cover.png",
-        gallery: [],
+        gallery: [
+          "/projects/ali/HomePage.png",
+          "/projects/ali/LoginPage.png",
+          "/projects/ali/ProductPage.png",
+          "/projects/ali/CheckoutPage.png",
+          "/projects/ali/OrderTrackingPage.png",
+          "/projects/ali/AdminManageOrders.png",
+          "/projects/ali/DashboardAdminPage.png",
+          "/projects/ali/SalesReportAdmin.png",
+        ],
       },
       detail: {
         problem:
@@ -461,6 +531,13 @@ export const site = {
         cover: "/assets/projects/college-practicum-projects/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "docs",
+          label: "Praktikum Reports (Google Drive)",
+          href: "https://drive.google.com/drive/folders/1hs-tuSyRrMLKtlDhWJ_gYWeDXM5_x8zS?usp=sharing",
+        },
+      ],
       detail: {
         process: [
           "Six graded practicum courses collected into one portfolio entry.",
@@ -484,6 +561,13 @@ export const site = {
         // cover: "/assets/projects/data-mining-business-intelligence/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "docs",
+          label: "Praktikum Reports (Google Drive)",
+          href: "https://drive.google.com/drive/folders/1hs-tuSyRrMLKtlDhWJ_gYWeDXM5_x8zS?usp=sharing",
+        },
+      ],
       detail: {
         objectives: [
           "Practise clustering and preprocessing on real datasets.",
@@ -509,6 +593,13 @@ export const site = {
         // cover: "/assets/projects/system-analysis-database-design/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "docs",
+          label: "Praktikum Reports (Google Drive)",
+          href: "https://drive.google.com/drive/folders/1hs-tuSyRrMLKtlDhWJ_gYWeDXM5_x8zS?usp=sharing",
+        },
+      ],
       detail: {
         objectives: [
           "Model a system with UML before building it.",
@@ -534,6 +625,13 @@ export const site = {
         // cover: "/assets/projects/hci-prototype/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "docs",
+          label: "Praktikum Reports (Google Drive)",
+          href: "https://drive.google.com/drive/folders/1hs-tuSyRrMLKtlDhWJ_gYWeDXM5_x8zS?usp=sharing",
+        },
+      ],
       detail: {
         objectives: [
           "Design an interface prototype for the HCI course.",
@@ -559,6 +657,13 @@ export const site = {
         // cover: "/assets/projects/ibm-skillsbuild/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "reference",
+          label: "View Certificate (PDF)",
+          href: "/assets/projects/ibm-skillsbuild/data%20classification%20and%20summarication%20using%20IBM%20Granite.pdf",
+        },
+      ],
       detail: {
         objectives: [
           "Cover the basics of data classification and summarization.",
@@ -582,6 +687,13 @@ export const site = {
         // cover: "/assets/projects/dicoding-ai/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "reference",
+          label: "View Certificate (PDF)",
+          href: "/assets/projects/dicoding-ai/sertifikat_course_belajarAI_653_5119109_131125213743.pdf",
+        },
+      ],
       detail: {
         objectives: [
           "Understand core artificial intelligence concepts.",
