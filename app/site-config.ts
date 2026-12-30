@@ -371,10 +371,10 @@ export const site = {
       tags: ["Brand Identity", "UI/UX", "Web Development", "Content"],
       thumbnail: { from: "#6B4F3A", to: "#151F14", monogram: "FC" },
       images: {
-        cover: undefined,
-        // cover: "/assets/projects/forward-coffee/cover.jpg",
+        cover: "/assets/projects/forward-coffee/cover.png",
         gallery: [],
       },
+      links: [{ kind: "demo", href: "https://forwardcoffee.netlify.app/" }],
       detail: {
         problem:
           "A new coffee brand needs more than a logo: a consistent identity, a clear voice, and a digital home that presents the product with quiet confidence.",
@@ -415,9 +415,14 @@ export const site = {
       tags: ["Express.js", "TypeScript", "Prisma ORM", "MySQL", "EJS"],
       thumbnail: { from: "#26406F", to: "#0B0F17", monogram: "SE" },
       images: {
-        cover: undefined,
-        // cover: "/assets/projects/sopinsya/cover.jpg",
-        gallery: [],
+        cover: "/assets/projects/sopinsya/cover.png",
+        gallery: [
+          "/assets/projects/sopinsya/01-tentang-kami.png",
+          "/assets/projects/sopinsya/02-detail-program.png",
+          "/assets/projects/sopinsya/03-studi-kasus.png",
+          "/assets/projects/sopinsya/04-dashboard-audit.png",
+          "/assets/projects/sopinsya/05-dashboard-admin.png",
+        ],
       },
       detail: {
         problem:
@@ -698,6 +703,55 @@ export const site = {
         objectives: [
           "Understand core artificial intelligence concepts.",
           "See how those concepts are applied in practice.",
+        ],
+      },
+    },
+
+    /* ---------------- 13. GUNADARMA DATABASE SYSTEMS ---------------- */
+    {
+      slug: "gunadarma-database-systems-training",
+      title: "Universitas Gunadarma — Fundamentals of Database Systems",
+      category: "certificates",
+      status: "Completed",
+      year: "2026",
+      description:
+        "Certificate of Training (No. 228796) on database fundamentals, held 21–26 September 2026 by Universitas Gunadarma.",
+      tags: ["Universitas Gunadarma", "Database", "SQL"],
+      thumbnail: { from: "#4C1D95", to: "#1E1B4B", monogram: "DB" },
+      images: {
+        cover: undefined,
+        // cover: "/assets/projects/gunadarma-database-systems/cover.jpg",
+        gallery: [],
+      },
+      detail: {
+        objectives: [
+          "Model data conceptually.",
+          "Design a database and the relational data model.",
+          "Use basic SQL commands.",
+        ],
+      },
+    },
+
+    /* ------------- 14. GUNADARMA JAVASCRIPT FUNDAMENTAL ------------- */
+    {
+      slug: "gunadarma-javascript-fundamentals",
+      title: "Universitas Gunadarma — JavaScript Programming Language Fundamental",
+      category: "certificates",
+      status: "Completed",
+      year: "2026",
+      description:
+        "Certificate of Training (No. 573880) on JavaScript fundamentals, held 30 October 2026 by Universitas Gunadarma.",
+      tags: ["Universitas Gunadarma", "JavaScript", "Programming"],
+      thumbnail: { from: "#B45309", to: "#0B0F17", monogram: "JS" },
+      images: {
+        cover: undefined,
+        // cover: "/assets/projects/gunadarma-javascript/cover.jpg",
+        gallery: [],
+      },
+      detail: {
+        objectives: [
+          "Understand JavaScript basics: variables, data types, operators, arrays and loops.",
+          "Apply object-oriented programming in JavaScript: objects, properties and methods.",
         ],
       },
     },
