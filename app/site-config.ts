@@ -372,7 +372,14 @@ export const site = {
       thumbnail: { from: "#6B4F3A", to: "#151F14", monogram: "FC" },
       images: {
         cover: "/assets/projects/forward-coffee/cover.png",
-        gallery: [],
+        gallery: [
+          "/assets/projects/forward-coffee/01-about.png",
+          "/assets/projects/forward-coffee/02-menu.png",
+          "/assets/projects/forward-coffee/03-preorder.png",
+          "/assets/projects/forward-coffee/04-values.png",
+          "/assets/projects/forward-coffee/05-journal.png",
+          "/assets/projects/forward-coffee/06-community.png",
+        ],
       },
       links: [{ kind: "demo", href: "https://forwardcoffee.netlify.app/" }],
       detail: {
@@ -723,6 +730,13 @@ export const site = {
         // cover: "/assets/projects/gunadarma-database-systems/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "reference",
+          label: "View Certificate (PDF)",
+          href: "/assets/projects/gunadarma-database-systems/sertifikat_dasar_sistem_basisdata_228796.pdf",
+        },
+      ],
       detail: {
         objectives: [
           "Model data conceptually.",
@@ -748,6 +762,13 @@ export const site = {
         // cover: "/assets/projects/gunadarma-javascript/cover.jpg",
         gallery: [],
       },
+      links: [
+        {
+          kind: "reference",
+          label: "View Certificate (PDF)",
+          href: "/assets/projects/gunadarma-javascript/sertifikat_javascript_fundamental_573880.pdf",
+        },
+      ],
       detail: {
         objectives: [
           "Understand JavaScript basics: variables, data types, operators, arrays and loops.",
